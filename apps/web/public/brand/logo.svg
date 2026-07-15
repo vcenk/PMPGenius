@@ -1,0 +1,16 @@
+<svg width="308" height="72" viewBox="0 0 308 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PMPGenius">
+  <defs>
+    <linearGradient id="pmpTile" x1="0" y1="0" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="72" height="72" rx="16" fill="url(#pmpTile)"/>
+  <path d="M17 50.6 L30.4 41.6 L41.6 47.2 L55 23.6" fill="none" stroke="#EFF6FF" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="17" cy="50.6" r="3" fill="#DBEAFE"/>
+  <circle cx="30.4" cy="41.6" r="3" fill="#DBEAFE"/>
+  <circle cx="41.6" cy="47.2" r="3" fill="#DBEAFE"/>
+  <circle cx="55" cy="23.6" r="4.2" fill="#06B6D4"/>
+  <circle cx="55" cy="23.6" r="4.2" fill="none" stroke="#EFF6FF" stroke-width="0.9"/>
+  <text x="92" y="46.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.5" fill="#0B1220">PMP<tspan fill="#2563EB">Genius</tspan></text>
+</svg>

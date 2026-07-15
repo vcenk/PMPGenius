@@ -1,11 +1,15 @@
+import { lightTheme, themeToCssVariables } from '@pmpgenius/design-tokens';
 import type { Metadata } from 'next';
+import type { CSSProperties } from 'react';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Project management learning | Development shell',
+  title: 'PMPGenius | Practice project decisions, not memorized answers',
   description:
-    'Development shell for an independent exam-preparation platform.',
+    'An independent, exam-versioned learning platform that teaches applied project-management decision-making.',
 };
+
+const themeVars = themeToCssVariables(lightTheme) as CSSProperties;
 
 export default function RootLayout({
   children,
@@ -13,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" style={themeVars}>
       <body>{children}</body>
     </html>
   );

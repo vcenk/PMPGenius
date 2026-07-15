@@ -1,4 +1,10 @@
-import { colors, radius, spacing } from '@pmpgenius/design-tokens';
+import {
+  elevation,
+  lightTheme,
+  radius,
+  spacing,
+  typography,
+} from '@pmpgenius/design-tokens';
 import { StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -13,8 +19,8 @@ export default function HomeScreen() {
           Learning shell ready
         </Text>
         <Text style={styles.body}>
-          Expo Router, strict TypeScript, and shared design tokens are wired.
-          Product features begin in the next phase.
+          Expo Router, strict TypeScript, and the shared design system are
+          wired. Product features begin in the next phase.
         </Text>
         <View
           accessibilityLabel="Bootstrap status: ready"
@@ -33,34 +39,37 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    backgroundColor: colors.surface[50],
+    backgroundColor: lightTheme.backgroundBase,
     justifyContent: 'center',
     padding: spacing[6],
   },
   card: {
-    backgroundColor: colors.surface[0],
-    borderColor: colors.surface[100],
+    backgroundColor: lightTheme.backgroundRaised,
+    borderColor: lightTheme.border,
     borderRadius: radius.lg,
     borderWidth: 1,
     gap: spacing[4],
     padding: spacing[6],
+    ...elevation.md,
   },
   eyebrow: {
-    color: colors.brand[700],
-    fontSize: 12,
-    fontWeight: '600',
-    letterSpacing: 1.2,
+    color: lightTheme.brand,
+    fontSize: typography.eyebrow.fontSize,
+    fontWeight: typography.eyebrow.weight,
+    letterSpacing: typography.eyebrow.letterSpacing,
+    lineHeight: typography.eyebrow.lineHeight,
   },
   title: {
-    color: colors.ink[950],
-    fontSize: 28,
-    fontWeight: '600',
-    lineHeight: 34,
+    color: lightTheme.textPrimary,
+    fontSize: typography.h1.fontSize,
+    fontWeight: typography.h1.weight,
+    letterSpacing: typography.h1.letterSpacing,
+    lineHeight: typography.h1.lineHeight,
   },
   body: {
-    color: colors.ink[600],
-    fontSize: 16,
-    lineHeight: 24,
+    color: lightTheme.textSecondary,
+    fontSize: typography.body.fontSize,
+    lineHeight: typography.body.lineHeight,
   },
   status: {
     alignItems: 'center',
@@ -69,14 +78,14 @@ const styles = StyleSheet.create({
     minHeight: 44,
   },
   statusDot: {
-    backgroundColor: colors.success[600],
-    borderRadius: radius.full,
+    backgroundColor: lightTheme.success,
+    borderRadius: radius.pill,
     height: 10,
     width: 10,
   },
   statusText: {
-    color: colors.ink[800],
-    fontSize: 14,
-    lineHeight: 20,
+    color: lightTheme.textPrimary,
+    fontSize: typography.small.fontSize,
+    lineHeight: typography.small.lineHeight,
   },
 });

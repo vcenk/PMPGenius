@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PMPGenius">
+  <defs>
+    <linearGradient id="pmpTile" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#pmpTile)"/>
+  <path d="M120 360 L216 296 L296 336 L392 168" fill="none" stroke="#EFF6FF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120" cy="360" r="21" fill="#DBEAFE"/>
+  <circle cx="216" cy="296" r="21" fill="#DBEAFE"/>
+  <circle cx="296" cy="336" r="21" fill="#DBEAFE"/>
+  <circle cx="392" cy="168" r="30" fill="#06B6D4"/>
+  <circle cx="392" cy="168" r="30" fill="none" stroke="#EFF6FF" stroke-width="6"/>
+</svg>
