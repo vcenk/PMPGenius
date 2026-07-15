@@ -1,0 +1,39 @@
+{
+  "name": "pmpgenius",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Bootstrap workspace for an exam-versioned project management learning platform.",
+  "packageManager": "pnpm@11.13.0",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "pnpm --filter @pmpgenius/mobile build && pnpm --filter @pmpgenius/admin build && pnpm --filter @pmpgenius/web build",
+    "db:lint": "supabase db lint --local --schema public --level error --fail-on error",
+    "db:reset": "supabase db reset --local",
+    "db:start": "supabase db start",
+    "db:types": "supabase gen types --local --schema public > packages/contracts/src/database.types.ts",
+    "dev": "pnpm --parallel --filter @pmpgenius/mobile --filter @pmpgenius/admin --filter @pmpgenius/web dev",
+    "dev:admin": "pnpm --filter @pmpgenius/admin dev",
+    "dev:mobile": "pnpm --filter @pmpgenius/mobile dev",
+    "dev:web": "pnpm --filter @pmpgenius/web dev",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "pnpm --recursive --if-present lint",
+    "test": "vitest run",
+    "test:content": "pnpm --filter @pmpgenius/content-schema test",
+    "test:db": "supabase test db --local supabase/tests",
+    "typecheck": "pnpm --recursive --if-present typecheck"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "eslint": "9.39.5",
+    "eslint-config-prettier": "10.1.8",
+    "globals": "17.7.0",
+    "prettier": "3.9.5",
+    "supabase": "2.109.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.64.0",
+    "vitest": "4.1.10"
+  }
+}

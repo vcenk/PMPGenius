@@ -1,0 +1,19 @@
+.expo
+.next
+**/next-env.d.ts
+coverage
+dist
+node_modules
+pnpm-lock.yaml
+supabase/.branches
+supabase/.temp
+
+# Product documentation is source material, not generated code.
+AGENTS.md
+MANIFEST.md
+PROJECT_STATUS.md
+README.md
+apps/*/AGENTS.md
+content/AGENTS.md
+docs/**
+supabase/AGENTS.md

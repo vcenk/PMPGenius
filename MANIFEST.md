@@ -1,0 +1,59 @@
+# Documentation Manifest
+
+Generated: 2026-07-14
+
+Total Markdown files: 53
+
+- `AGENTS.md`
+- `PROJECT_STATUS.md`
+- `README.md`
+- `apps/admin/AGENTS.md`
+- `apps/mobile/AGENTS.md`
+- `apps/web/AGENTS.md`
+- `content/AGENTS.md`
+- `docs/00_START_HERE.md`
+- `docs/01_PRODUCT_VISION.md`
+- `docs/02_PRODUCT_REQUIREMENTS.md`
+- `docs/03_FEATURE_CATALOG.md`
+- `docs/04_PERSONAS_AND_USER_JOURNEYS.md`
+- `docs/05_PMP_2026_EXAM_BLUEPRINT.md`
+- `docs/06_INFORMATION_ARCHITECTURE.md`
+- `docs/07_UX_FLOWS.md`
+- `docs/08_DESIGN_SYSTEM.md`
+- `docs/09_TECHNICAL_ARCHITECTURE.md`
+- `docs/10_REPOSITORY_STRUCTURE.md`
+- `docs/11_DATABASE_SCHEMA.md`
+- `docs/12_CONTENT_MODEL_AND_VERSIONING.md`
+- `docs/13_QUESTION_AUTHORING_STANDARD.md`
+- `docs/14_LEARNING_AND_ADAPTIVE_ENGINE.md`
+- `docs/15_READINESS_SCORE.md`
+- `docs/16_AI_COACH_SPEC.md`
+- `docs/17_API_AND_EDGE_FUNCTIONS.md`
+- `docs/18_OFFLINE_SYNC.md`
+- `docs/19_AUTH_SECURITY_PRIVACY.md`
+- `docs/20_SUBSCRIPTIONS_MONETIZATION.md`
+- `docs/21_ADMIN_CMS.md`
+- `docs/22_ANALYTICS_AND_EXPERIMENTS.md`
+- `docs/23_TESTING_STRATEGY.md`
+- `docs/24_DEVOPS_RELEASE.md`
+- `docs/25_WINDOWS_SETUP.md`
+- `docs/26_CODEX_WORKFLOW.md`
+- `docs/27_IMPLEMENTATION_ROADMAP.md`
+- `docs/28_INITIAL_BACKLOG.md`
+- `docs/29_WEB_DOMAIN_STRATEGY.md`
+- `docs/30_LEGAL_BRAND_AND_CONTENT_POLICY.md`
+- `docs/31_RISK_REGISTER.md`
+- `docs/32_DEFINITION_OF_DONE.md`
+- `docs/33_REFERENCE_SOURCES.md`
+- `docs/34_DECISIONS_LOG.md`
+- `docs/prompts/CODEX_00_BOOTSTRAP.md`
+- `docs/prompts/CODEX_01_DATABASE.md`
+- `docs/prompts/CODEX_02_AUTH_ONBOARDING.md`
+- `docs/prompts/CODEX_03_STUDY_ENGINE.md`
+- `docs/prompts/CODEX_04_PRACTICE_ENGINE.md`
+- `docs/prompts/CODEX_05_PROGRESS.md`
+- `docs/prompts/CODEX_06_SUBSCRIPTIONS.md`
+- `docs/prompts/CODEX_07_ADMIN.md`
+- `docs/prompts/CODEX_08_AI_COACH.md`
+- `docs/prompts/CODEX_09_RELEASE.md`
+- `supabase/AGENTS.md`

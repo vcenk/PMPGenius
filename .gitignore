@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+.expo/
+.next/
+dist/
+out/
+coverage/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# TypeScript
+*.tsbuildinfo
