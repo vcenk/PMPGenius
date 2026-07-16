@@ -1,0 +1,8 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PMPGenius adaptive icon foreground">
+  <path d="M308 656 L452 560 L572 620 L716 368" fill="none" stroke="#EFF6FF" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="308" cy="656" r="32" fill="#DBEAFE"/>
+  <circle cx="452" cy="560" r="32" fill="#DBEAFE"/>
+  <circle cx="572" cy="620" r="32" fill="#DBEAFE"/>
+  <circle cx="716" cy="368" r="45" fill="#06B6D4"/>
+  <circle cx="716" cy="368" r="45" fill="none" stroke="#EFF6FF" stroke-width="9"/>
+</svg>

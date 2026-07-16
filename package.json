@@ -8,6 +8,7 @@
     "node": ">=24.0.0"
   },
   "scripts": {
+    "assets:mobile": "node scripts/generate-mobile-assets.mjs",
     "build": "pnpm --filter @pmpgenius/mobile build && pnpm --filter @pmpgenius/admin build && pnpm --filter @pmpgenius/web build",
     "db:lint": "supabase db lint --local --schema public --level error --fail-on error",
     "db:reset": "supabase db reset --local",
@@ -27,6 +28,7 @@
   },
   "devDependencies": {
     "@eslint/js": "9.39.5",
+    "@resvg/resvg-js": "^2.6.2",
     "eslint": "9.39.5",
     "eslint-config-prettier": "10.1.8",
     "globals": "17.7.0",

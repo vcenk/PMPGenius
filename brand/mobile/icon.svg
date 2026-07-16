@@ -1,0 +1,15 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PMPGenius app icon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#g)"/>
+  <path d="M254 694 L436 573 L588 649 L770 330" fill="none" stroke="#EFF6FF" stroke-width="49" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="254" cy="694" r="40" fill="#DBEAFE"/>
+  <circle cx="436" cy="573" r="40" fill="#DBEAFE"/>
+  <circle cx="588" cy="649" r="40" fill="#DBEAFE"/>
+  <circle cx="770" cy="330" r="57" fill="#06B6D4"/>
+  <circle cx="770" cy="330" r="57" fill="none" stroke="#EFF6FF" stroke-width="11"/>
+</svg>
