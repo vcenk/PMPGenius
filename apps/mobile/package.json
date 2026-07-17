@@ -3,9 +3,12 @@
   "main": "expo-router/entry",
   "version": "0.0.0",
   "dependencies": {
+    "@expo-google-fonts/jetbrains-mono": "^0.4.1",
+    "@expo-google-fonts/schibsted-grotesk": "^0.4.2",
     "@pmpgenius/design-tokens": "workspace:*",
     "expo": "~57.0.4",
     "expo-constants": "~57.0.3",
+    "expo-font": "~57.0.1",
     "expo-linking": "~57.0.2",
     "expo-router": "~57.0.4",
     "expo-splash-screen": "~57.0.2",
@@ -16,6 +19,7 @@
     "react-native": "0.86.0",
     "react-native-safe-area-context": "~5.7.0",
     "react-native-screens": "4.25.2",
+    "react-native-svg": "15.15.4",
     "react-native-web": "~0.21.0"
   },
   "devDependencies": {

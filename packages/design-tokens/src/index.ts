@@ -264,7 +264,7 @@ export const darkTheme = {
   focusRing: colors.brand[400],
 } as const;
 
-export type ThemeColors = typeof lightTheme;
+export type ThemeColors = { readonly [K in keyof typeof lightTheme]: string };
 export type TypographyToken = (typeof typography)[keyof typeof typography];
 
 /** Flatten a semantic theme into CSS custom properties for the web/admin apps. */
