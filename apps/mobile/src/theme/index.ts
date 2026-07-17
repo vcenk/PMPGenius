@@ -3,6 +3,7 @@ export {
   darkTheme,
   elevation,
   focusRing,
+  fontFamily,
   lightTheme,
   motion,
   radius,
