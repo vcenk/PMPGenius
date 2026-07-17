@@ -1,10 +1,10 @@
 import { radius, spacing } from '@pmpgenius/design-tokens';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
-import { Pressable, View } from 'react-native';
+import { View } from 'react-native';
 
 import { BrandMark, CalendarIcon, ClockIcon } from '../components/icons';
-import { Button, Card, Screen, Text } from '../components/ui';
+import { Button, Card, Screen, SegmentedControl, Text } from '../components/ui';
 import { useTheme } from '../theme/ThemeProvider';
 
 const HOURS = ['3–5', '6–8', '9+'];
@@ -76,41 +76,8 @@ export default function OnboardingScreen() {
       >
         HOURS PER WEEK
       </Text>
-      <View
-        style={{
-          flexDirection: 'row',
-          gap: spacing[2],
-          marginBottom: spacing[4],
-        }}
-      >
-        {HOURS.map((h) => {
-          const active = h === hours;
-          return (
-            <Pressable
-              key={h}
-              onPress={() => setHours(h)}
-              style={{
-                flex: 1,
-                alignItems: 'center',
-                paddingVertical: 11,
-                borderRadius: radius.md,
-                borderWidth: active ? 2 : 1,
-                borderColor: active ? colors.brand : colors.border,
-                backgroundColor: active
-                  ? colors.brandSubtle
-                  : colors.backgroundRaised,
-              }}
-            >
-              <Text
-                variant="small"
-                color={active ? colors.brandHover : colors.textSecondary}
-                style={{ fontWeight: active ? '600' : '400' }}
-              >
-                {h}
-              </Text>
-            </Pressable>
-          );
-        })}
+      <View style={{ marginBottom: spacing[4] }}>
+        <SegmentedControl options={HOURS} value={hours} onChange={setHours} />
       </View>
 
       <Card style={{ marginBottom: spacing[6] }}>
