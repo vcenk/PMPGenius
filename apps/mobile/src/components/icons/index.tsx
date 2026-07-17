@@ -142,3 +142,46 @@ export function ClockIcon({ color = '#B45309', size = 18 }: IconProps) {
     </Svg>
   );
 }
+
+export function XIcon({ color = '#fff', size = 14 }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Path
+        d="M6 6l12 12M18 6L6 18"
+        stroke={color}
+        strokeWidth={3}
+        strokeLinecap="round"
+      />
+    </Svg>
+  );
+}
+
+export function BookmarkIcon({ color = '#64748B', size = 20 }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Path
+        d="M6 4h12v16l-6-4-6 4z"
+        stroke={color}
+        strokeWidth={2}
+        strokeLinejoin="round"
+      />
+    </Svg>
+  );
+}
+
+export function LockIcon({ color = '#94A3B8', size = 14 }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Rect
+        x={5}
+        y={11}
+        width={14}
+        height={9}
+        rx={2}
+        stroke={color}
+        strokeWidth={2}
+      />
+      <Path d="M8 11V8a4 4 0 0 1 8 0v3" stroke={color} strokeWidth={2} />
+    </Svg>
+  );
+}

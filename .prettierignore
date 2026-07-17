@@ -8,6 +8,9 @@ pnpm-lock.yaml
 supabase/.branches
 supabase/.temp
 
+# Verbatim design source of record — never reformat.
+brand/design/**
+
 # Product documentation is source material, not generated code.
 AGENTS.md
 MANIFEST.md

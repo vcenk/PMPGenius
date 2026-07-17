@@ -1,3 +1,4 @@
+export { AnswerOption, type AnswerState } from './AnswerOption';
 export { Badge, type BadgeTone } from './Badge';
 export { Button, type ButtonSize, type ButtonVariant } from './Button';
 export { Card } from './Card';
