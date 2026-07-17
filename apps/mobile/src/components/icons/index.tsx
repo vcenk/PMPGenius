@@ -185,3 +185,107 @@ export function LockIcon({ color = '#94A3B8', size = 14 }: IconProps) {
     </Svg>
   );
 }
+
+export function ChevronLeftIcon({ color = '#1E293B', size = 16 }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Path
+        d="M15 5l-7 7 7 7"
+        stroke={color}
+        strokeWidth={2.4}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </Svg>
+  );
+}
+
+export function ArrowRightIcon({ color = '#fff', size = 19 }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Path
+        d="M4 12h14M12 5l7 7-7 7"
+        stroke={color}
+        strokeWidth={2}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </Svg>
+  );
+}
+
+export function WarningTriangleIcon({
+  color = '#F0B429',
+  size = 16,
+}: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Path
+        d="M12 3L2 20h20L12 3z"
+        stroke={color}
+        strokeWidth={2}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <Path
+        d="M12 10v4M12 17h0"
+        stroke={color}
+        strokeWidth={2}
+        strokeLinecap="round"
+      />
+    </Svg>
+  );
+}
+
+export function CitationIcon({ color = '#2563EB', size = 13 }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Path
+        d="M5 11l14-7-7 14-2-5z"
+        stroke={color}
+        strokeWidth={2}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </Svg>
+  );
+}
+
+export function TableIcon({ color = '#F0B429', size = 18 }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Rect
+        x={3}
+        y={4}
+        width={18}
+        height={16}
+        rx={2}
+        stroke={color}
+        strokeWidth={2}
+      />
+      <Path d="M3 10h18M9 10v10" stroke={color} strokeWidth={2} />
+    </Svg>
+  );
+}
+
+export function CalendarIcon({ color = '#64748B', size = 18 }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Rect
+        x={4}
+        y={5}
+        width={16}
+        height={16}
+        rx={2}
+        stroke={color}
+        strokeWidth={2}
+      />
+      <Path
+        d="M4 10h16M8 3v4M16 3v4"
+        stroke={color}
+        strokeWidth={2}
+        strokeLinecap="round"
+      />
+    </Svg>
+  );
+}

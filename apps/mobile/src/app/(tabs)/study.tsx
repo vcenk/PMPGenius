@@ -1,6 +1,7 @@
 import { radius, spacing } from '@pmpgenius/design-tokens';
+import { useRouter } from 'expo-router';
 import { useState } from 'react';
-import { View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
 import { CheckIcon, LockIcon } from '../../components/icons';
 import { Card, Chip, ProgressBar, Screen, Text } from '../../components/ui';
@@ -37,6 +38,7 @@ const PATHS: PathItem[] = [
 
 export default function StudyScreen() {
   const { colors } = useTheme();
+  const router = useRouter();
   const [active, setActive] = useState('People');
 
   return (
@@ -92,46 +94,51 @@ export default function StudyScreen() {
 
       <View style={{ gap: spacing[2] + 1 }}>
         {PATHS.map((p) => (
-          <Card
+          <Pressable
             key={p.title}
-            style={{
-              opacity: p.status === 'locked' ? 0.65 : 1,
-              borderColor:
-                p.status === 'current' ? colors.brand : colors.border,
-              borderWidth: p.status === 'current' ? 2 : 1,
-            }}
+            disabled={p.status === 'locked'}
+            onPress={() => router.push('/lesson')}
           >
-            <View
+            <Card
               style={{
-                flexDirection: 'row',
-                alignItems: 'center',
-                gap: spacing[3],
+                opacity: p.status === 'locked' ? 0.65 : 1,
+                borderColor:
+                  p.status === 'current' ? colors.brand : colors.border,
+                borderWidth: p.status === 'current' ? 2 : 1,
               }}
             >
-              <PathBadge item={p} />
-              <View style={{ flex: 1 }}>
-                <Text
-                  variant="small"
-                  color={colors.textPrimary}
-                  style={{ fontWeight: '600' }}
-                >
-                  {p.title}
-                </Text>
-                <Text
-                  variant="small"
-                  color={
-                    p.status === 'current' ? colors.brand : colors.textMuted
-                  }
-                  style={{
-                    fontSize: 11.5,
-                    fontWeight: p.status === 'current' ? '600' : '400',
-                  }}
-                >
-                  {p.meta}
-                </Text>
+              <View
+                style={{
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: spacing[3],
+                }}
+              >
+                <PathBadge item={p} />
+                <View style={{ flex: 1 }}>
+                  <Text
+                    variant="small"
+                    color={colors.textPrimary}
+                    style={{ fontWeight: '600' }}
+                  >
+                    {p.title}
+                  </Text>
+                  <Text
+                    variant="small"
+                    color={
+                      p.status === 'current' ? colors.brand : colors.textMuted
+                    }
+                    style={{
+                      fontSize: 11.5,
+                      fontWeight: p.status === 'current' ? '600' : '400',
+                    }}
+                  >
+                    {p.meta}
+                  </Text>
+                </View>
               </View>
-            </View>
-          </Card>
+            </Card>
+          </Pressable>
         ))}
       </View>
     </Screen>

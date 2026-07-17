@@ -1,4 +1,5 @@
 import { radius, spacing } from '@pmpgenius/design-tokens';
+import { useRouter } from 'expo-router';
 import { Pressable, View } from 'react-native';
 
 import { TargetIcon } from '../../components/icons';
@@ -15,6 +16,7 @@ import { useTheme } from '../../theme/ThemeProvider';
 
 export default function TodayScreen() {
   const { colors, mode, toggle } = useTheme();
+  const router = useRouter();
 
   return (
     <Screen scroll>
@@ -83,7 +85,10 @@ export default function TodayScreen() {
         </View>
       </View>
 
-      <View
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel="Adjust study plan"
+        onPress={() => router.push('/onboarding')}
         style={{
           borderRadius: radius.xl,
           overflow: 'hidden',
@@ -122,7 +127,7 @@ export default function TodayScreen() {
             </Text>
           </View>
         </View>
-      </View>
+      </Pressable>
 
       <Text
         variant="eyebrow"
@@ -164,7 +169,7 @@ export default function TodayScreen() {
           variant="amber"
           size="md"
           fullWidth
-          onPress={() => {}}
+          onPress={() => router.push('/practice')}
         />
       </Card>
 

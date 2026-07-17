@@ -1,4 +1,5 @@
 import { radius, spacing } from '@pmpgenius/design-tokens';
+import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, Text as RNText, View } from 'react-native';
 
@@ -25,6 +26,7 @@ const ANSWERED = 4;
 
 export default function PracticeScreen() {
   const { colors } = useTheme();
+  const router = useRouter();
   const [selected, setSelected] = useState<string | null>('B');
 
   return (
@@ -37,9 +39,26 @@ export default function PracticeScreen() {
           marginBottom: spacing[3],
         }}
       >
-        <Text variant="small" color={colors.textSecondary}>
-          Question 4 of 10
-        </Text>
+        <View
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            gap: spacing[3],
+          }}
+        >
+          <Text variant="small" color={colors.textSecondary}>
+            Question 4 of 10
+          </Text>
+          <Pressable onPress={() => router.push('/scenario')}>
+            <Text
+              variant="small"
+              color={colors.brand}
+              style={{ fontWeight: '600' }}
+            >
+              Scenario Lab →
+            </Text>
+          </Pressable>
+        </View>
         <Badge tone="warning" label="0:42" icon={<ClockIcon size={12} />} />
       </View>
 
@@ -122,7 +141,7 @@ export default function PracticeScreen() {
           size="lg"
           fullWidth
           disabled={!selected}
-          onPress={() => {}}
+          onPress={() => router.push('/explanation')}
           style={{ flex: 1 }}
         />
       </View>
